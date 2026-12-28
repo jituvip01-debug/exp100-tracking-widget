@@ -73,3 +73,12 @@ curl "https://exp100.com/api/v1/translate?lang=zh&text=%E1%9E%80%E1%9F%86%E1%9E%
 ## License
 
 MIT License — free for commercial and non-commercial websites.
+
+---
+
+## Live 2026 Tools & Ultra-Short Shareable Tracking Links (v9.0)
+
+- **Ultra-Short Auto-Localized Tracking Link**: Share `https://exp100.com/t/<tracking_number>` with any buyer — automatically detects their device language across **14 languages** (English, Chinese, Traditional Chinese, Khmer, Thai, Vietnamese, Malay, Indonesian, Japanese, Korean, French, German, Spanish, Arabic) with **zero login and zero phone-number verification**.
+- **Tracking Number Format Detector (52 Carriers)**: Identify whether a code belongs to UPS (`1Z`), Cainiao (`LP`), YunExpress (`YT`), SingPost (`SG`), USPS (`US`), DHL, FedEx, J&T Cambodia, or Virak Buntham (VET) in 1 second → [https://exp100.com/en/tracking-number-format](https://exp100.com/en/tracking-number-format)
+- **2026 Cambodia Customs Duty & DDP Consolidation Guide**: Learn how Pinduoduo, Taobao, and 1688 buyers ship from Guangzhou to Phnom Penh & all 25 Cambodian provinces tax-included (from $0.85/kg) → [https://exp100.com/en/cambodia-customs-duty](https://exp100.com/en/cambodia-customs-duty)
+- **Official China-to-Cambodia Logistics Partner**: [V Express Official Portal](https://www.vexpress.com.cn/en/) | [Free CBM & Volumetric Weight Calculator](https://exp100.com/en/calculator)
